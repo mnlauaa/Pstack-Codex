@@ -1,6 +1,6 @@
 # Codex port record
 
-Upstream is Lauren Tan's pstack 0.15.48 from cursor/plugins commit `96af3b7a4eaf4bab2535d1591f29aae61a3c605d`. This local adaptation is version 0.15.48. Retain LICENSE and this provenance when redistributing.
+Upstream is Lauren Tan's pstack 0.15.49 from cursor/plugins commit `4d5593ed7f5d978ab643800443aad3d8c131d289`. This local adaptation is version 0.15.49. Retain LICENSE and this provenance when redistributing.
 
 The 59-skill main collection and all 23 playbooks are retained. Changes add a root entry skill and portable plugin manifest, normalize skill metadata, preserve existing invocation policies, and bind execution through skills/poteto-mode/references/codex-runtime.md. Model setup now uses project-local JSON with inheritance defaults. Delegation uses native tool schemas and explicit writer isolation. The plan checker and templates use installed-playbook and hourly-audit markers. History is scoped through available Codex tools. Worktree history is optional explicit input, and uncertain history cannot classify a checkout as safe to delete.
 
@@ -22,3 +22,5 @@ In 0.15.43, architecture sketches two shapes inline and uses Arena only for larg
 In 0.15.46, statechart imports Windows newline handling, explicit UTF-8 Java output, and a TypeScript cleanup process using platform-specific process termination. The new executable files remain upstream-exact; the prior two-file macOS/type patch remains. Native Windows has not been exercised here. Upstream Gemini 4 Neon defaults, automatic panel migrations and provider-specific budget rules are intentionally not imported into active Codex instructions. Existing supported user model/effort choices remain authoritative.
 
 In 0.15.48, `$reframe` adds source-checked terminology, neighboring-field comparisons and a rewritten description. Its explicit-only policy is expressed in `agents/openai.yaml`; the runtime binding preserves scoped source access and user constraints. Missing source access is reported, unconfirmed citations are omitted, and the underlying task is not implemented. All executable scripts remain identical to the validated 0.15.46 port.
+
+In 0.15.49, statechart adds Lean 4.34.1 proof extraction, dependency charts, proof trees, trust findings and rendering styles. The new executable implementation remains upstream-exact; the existing two-file macOS/type patch is retained. The skill requires inspected existing tools or authorized scoped provisioning, scratch package copies for Lake writes, executable-input review and fresh outputs. Replay/custom extraction overrides cannot stand in for a live proof check.

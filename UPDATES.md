@@ -1,5 +1,17 @@
 # Pstack Codex updates
 
+## 0.15.49 — 2026-11-30
+
+Updated original **0.15.48 → 0.15.49**, source `4d5593ed7f5d978ab643800443aad3d8c131d289`, pristine snapshot `b7e238677d9a9d5ae58c4ac7e00a3bd7d2f5e10d`. Ninety-eight upstream paths changed (88 added, ten modified); the collection remains 59 main skills and 23 Codex playbooks.
+
+- `$statechart` now accepts Lean 4.34.1 proofs as well as TLA+ models. It draws lemma dependencies and proof trees, reports unproven gaps, failing steps, open goals, native computation and custom axioms, and supports plain-English views and optional tactic labels. Trust marks cannot be hidden by a view.
+- Imported the Lean extractor, compiler passes, CLI dispatch, fixtures, tests and proof-chart rendering styles. New executable content remains upstream-exact. The prior two-file macOS/type patch remains; no new downstream executable patch was needed.
+- Codex requires inspected existing tools or authorized scoped provisioning, scratch Lean package copies for Lake writes/dependency resolution, inspected executable inputs, and fresh outputs. Replay/custom extraction overrides do not count as live proof evidence. Missing capabilities remain blocked/unverified. Existing model settings, authorization, scheduling, core scripts and invocation policies are unchanged.
+
+- **524 statechart tests, 61 Bun tests, four Node tests, three provenance tests, TypeScript and all 63 skill validators passed.** Actual Lean extraction, TLC and SVG rendering ran. Independent same-model forward evaluation correctly distinguished an unproven refund claim from a successful build; a missing-toolchain check exited 2 without output.
+
+See [validation](VALIDATION.md) and [inventory](docs/upstream-0.15.49.tsv) for checks and limits. The ordinary merge preserves original snapshot ancestry and published history. This scheduled update does not refresh the installed plugin.
+
 ## 0.15.48 — 2026-11-24
 
 Updated original **0.15.46 → 0.15.48**, source `96af3b7a4eaf4bab2535d1591f29aae61a3c605d`, pristine snapshot `5589e78da6578a3113609e5a3b9d00591768ff0c`. Six upstream paths changed; the collection now has 59 main skills and 23 Codex playbooks.

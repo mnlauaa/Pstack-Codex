@@ -2,13 +2,13 @@
   "repository": "https://github.com/cursor/plugins",
   "path": "pstack",
   "ref": "main",
-  "version": "0.15.48",
-  "commit": "96af3b7a4eaf4bab2535d1591f29aae61a3c605d",
-  "previous_commit": "fbb86c09bbb4a25e490aaed136899ced1e9140e4",
-  "checked_on": "2026-11-24",
-  "archive_sha256": "5b34876d90f15e0db6bb975becd4c5dbd903588b680ea58d2ea4a14c61f7203d",
+  "version": "0.15.49",
+  "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+  "previous_commit": "96af3b7a4eaf4bab2535d1591f29aae61a3c605d",
+  "checked_on": "2026-11-30",
+  "archive_sha256": "94a88ea6eea27f0ef622bdb1686e754e6680de5afe94d135ba276de6779d6d14",
   "signature_verification": "not performed",
-  "local_version": "0.15.48",
-  "snapshot_commit": "5589e78da6578a3113609e5a3b9d00591768ff0c",
-  "snapshot_tree": "971573532de6714a4ddff8ec39b52d021ebf161a"
+  "local_version": "0.15.49",
+  "snapshot_commit": "b7e238677d9a9d5ae58c4ac7e00a3bd7d2f5e10d",
+  "snapshot_tree": "e7c3c1d3bd62fd84ffa7ffdbe91fa0f4983425ac"
 }

@@ -4,7 +4,7 @@ A community-maintained Codex port of [Lauren Tan’s pstack](https://github.com/
 
 This port tracks the original upstream while adapting its instructions to Codex’s tools and authorization boundaries. It is not an official Cursor or OpenAI project.
 
-**Port version:** 0.15.48 · **Upstream:** 0.15.48 · **Source commit:** [`96af3b7`](https://github.com/cursor/plugins/tree/96af3b7a4eaf4bab2535d1591f29aae61a3c605d/pstack)
+**Port version:** 0.15.49 · **Upstream:** 0.15.49 · **Source commit:** [`4d5593e`](https://github.com/cursor/plugins/tree/4d5593ed7f5d978ab643800443aad3d8c131d289/pstack)
 
 ## What’s included
 
@@ -15,7 +15,7 @@ This port tracks the original upstream while adapting its instructions to Codex�
 - `$ketchup-video` for a silent visual catch-up with pending decisions kept as text.
 - `$ketchup` for a visual catch-up with every pending decision, its evidence, and risk.
 - `$in-your-own-words` to confirm the agent understands your goal before work starts.
-- [`$statechart`](skills/statechart/SKILL.md) to check a TLA+ model and show modeled behavior and bug paths as Mermaid charts; rendering is a separate step.
+- [`$statechart`](skills/statechart/SKILL.md) to check a TLA+ model or audit a Lean 4 proof, then draw model bug paths, lemma dependencies and proof trees as Mermaid charts; rendering is a separate step.
 - `$sharpen` to rewrite a prompt with expert methods, raw sources, an outside check, and experiments for empirical choices, without executing the task.
 - [`$reframe`](skills/reframe/SKILL.md) to name your problem with source-checked expert terms and neighboring-field analogies, then rewrite your description without implementing it.
 - `$create-formal-verification-skill` and `$maintain-formal-verification-skill` for bounded property checks and keeping them aligned with the code. Verifiers are not bundled.
@@ -67,7 +67,7 @@ The main collection retains its existing explicit-invocation policies. The new e
 
 Plain instruction workflows need no package installation. The GitHub-watcher tools need Bun, their pinned dependencies, and authenticated GitHub CLI. Orchestration uses native Codex tools and durable run files; the removed upstream orchestration CLI is no longer bundled. In a writable source checkout, run `bun install --frozen-lockfile` in `skills/poteto-mode/scripts/`. For an immutable plugin cache, use a writable copy. Node runs the plan checker. PR stacks follow actual dependencies and retain one writer per branch; independent work can target trunk directly.
 
-`$statechart` requires a TypeScript-capable runtime (Node 22.18+ on the Node 22 line, Node 23.6+, Bun 1.1.5+, or Deno 2), Java 11+, and TLC. Set `JAVA` to the Java binary and `TLA2TOOLS` to `tla2tools.jar`. SVG rendering uses Pele 1.9.0. These tools are not bundled. Use a prepared renderer cache or authorize installation into a temporary `XDG_CACHE_HOME`. Without explicit paths or a prepared cache, upstream helpers can attempt mise or npm installation. The Codex skill checks installation scope first and reports missing capabilities as blocked.
+`$statechart` requires a TypeScript-capable runtime (Node 22.18+ on the Node 22 line, Node 23.6+, Bun 1.1.5+, or Deno 2). TLA+ checks additionally require Java 11+ and TLC. Set `JAVA` to the Java binary and `TLA2TOOLS` to `tla2tools.jar`. SVG rendering uses Pele 1.9.0. Lean proof checks require an existing Lean/lake 4.34.1 toolchain (`LEAN_SYSROOT`); use a scratch package copy because `lake setup-file` may write build metadata. Lean files, Lake configuration and view modules execute code. These tools are not bundled. Use a prepared renderer cache or authorize installation into a temporary `XDG_CACHE_HOME`. Without explicit paths or a prepared cache, upstream helpers can attempt mise or npm installation. The Codex skill checks installation scope first and reports missing capabilities as blocked.
 
 Persistent checks require a real scheduler exposed by the host. A skill and a polling process do not themselves keep a closed application running. Required live UI proof needs actual browser/app control and recording support where specified.
 
@@ -81,11 +81,11 @@ The [guide](docs/guide/README.md) retains the engineering walkthroughs. Use the 
 
 We track original `cursor/plugins/pstack` directly. The `upstream` branch holds its untouched subtree; `main` carries the Codex adaptation. Future changes merge through these shared ancestors. Maintainers should start with [AGENTS.md](AGENTS.md) and [UPSTREAM.md](UPSTREAM.md).
 
-This port is version 0.15.48, matching the integrated upstream version. [UPDATES.md](UPDATES.md) lists the features, fixes, and retained Codex differences. [UPSTREAM.md](UPSTREAM.md) explains how to merge the next original pstack update; [UPSTREAM.json](UPSTREAM.json) pins the integrated source. This update adds explicit-only `$reframe` for grounded terminology and clearer requirements. Codex scope, model settings, authorization and scheduling remain unchanged.
+This port is version 0.15.49, matching the integrated upstream version. [UPDATES.md](UPDATES.md) lists the features, fixes, and retained Codex differences. [UPSTREAM.md](UPSTREAM.md) explains how to merge the next original pstack update; [UPSTREAM.json](UPSTREAM.json) pins the integrated source. This update adds Lean 4.34.1 proof extraction and charts to `$statechart`, including visible proof gaps, native computation and custom axioms. Codex scope, model settings, authorization and scheduling remain unchanged.
 
 ## Validation
 
-This integration passed 61 Bun tests, four Node tests, three provenance tests, core TypeScript checks and all 63 skill validators. The unchanged statechart scripts retain the 407-test validation from 0.15.46; that suite was not rerun for this instruction-only update. See [VALIDATION.md](VALIDATION.md) for the control failures, fixes, and tested scope.
+This integration passed 524 statechart tests (including live Lean extraction), 61 Bun tests, four Node tests, three provenance tests, strict TypeScript checks and all 63 skill validators. An independent skill trial also exercised Lean proof-gap reporting and SVG rendering. See [VALIDATION.md](VALIDATION.md) for the control failures, fixes, and tested scope.
 
 To run the script checks locally, with Bun and Node installed:
 

@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: live Lean v4.34.1 corpus parity: BranchFold
+ok 1 - live Lean v4.34.1 corpus parity: BranchFold
+  ---
+  duration_ms: 7652.929667
+  type: 'test'
+  ...
+# Subtest: live Lean v4.34.1 corpus parity: Clean
+ok 2 - live Lean v4.34.1 corpus parity: Clean
+  ---
+  duration_ms: 3809.471708
+  type: 'test'
+  ...
+# Subtest: live Lean v4.34.1 corpus parity: CustomAxiom
+ok 3 - live Lean v4.34.1 corpus parity: CustomAxiom
+  ---
+  duration_ms: 4223.811667
+  type: 'test'
+  ...
+# Subtest: live Lean v4.34.1 corpus parity: EquationArms
+ok 4 - live Lean v4.34.1 corpus parity: EquationArms
+  ---
+  duration_ms: 4069.905584
+  type: 'test'
+  ...
+# Subtest: live Lean v4.34.1 corpus parity: ErrorTactic
+ok 5 - live Lean v4.34.1 corpus parity: ErrorTactic
+  ---
+  duration_ms: 3477.779
+  type: 'test'
+  ...
+# Subtest: live Lean v4.34.1 corpus parity: InlineSubproof
+ok 6 - live Lean v4.34.1 corpus parity: InlineSubproof
+  ---
+  duration_ms: 3788.731333
+  type: 'test'
+  ...
+# Subtest: live Lean v4.34.1 corpus parity: Mutual
+ok 7 - live Lean v4.34.1 corpus parity: Mutual
+  ---
+  duration_ms: 3439.238125
+  type: 'test'
+  ...
+# Subtest: live Lean v4.34.1 corpus parity: NativeDecide
+ok 8 - live Lean v4.34.1 corpus parity: NativeDecide
+  ---
+  duration_ms: 3711.803125
+  type: 'test'
+  ...
+# Subtest: live Lean v4.34.1 corpus parity: TermMode
+ok 9 - live Lean v4.34.1 corpus parity: TermMode
+  ---
+  duration_ms: 3367.053417
+  type: 'test'
+  ...
+# Subtest: live Lean v4.34.1 corpus parity: WithSorry
+ok 10 - live Lean v4.34.1 corpus parity: WithSorry
+  ---
+  duration_ms: 3293.70875
+  type: 'test'
+  ...
+# Subtest: live extraction isolates facts from \#eval and \#print stdout in the Lean file
+ok 11 - live extraction isolates facts from \#eval and \#print stdout in the Lean file
+  ---
+  duration_ms: 3286.874167
+  type: 'test'
+  ...
+# Subtest: live extraction ignores errors in unrelated sibling declarations in the same file
+ok 12 - live extraction ignores errors in unrelated sibling declarations in the same file
+  ---
+  duration_ms: 3057.1435
+  type: 'test'
+  ...
+# Subtest: unsound proof.mmd cases exit 1, never report Clean, and mark at least one proof block
+ok 13 - unsound proof.mmd cases exit 1, never report Clean, and mark at least one proof block
+  ---
+  duration_ms: 44093.718
+  type: 'test'
+  ...
+# Subtest: verdict consistency, mutual/aux-name blame, CRLF slicing, and unsafe/non-theorem rejection
+ok 14 - verdict consistency, mutual/aux-name blame, CRLF slicing, and unsafe/non-theorem rejection
+  ---
+  duration_ms: 19527.348
+  type: 'test'
+  ...
+# Subtest: term-mode have/let inner by-proofs are marked partial and independent mutual siblings do not pollute diagnostics
+ok 15 - term-mode have/let inner by-proofs are marked partial and independent mutual siblings do not pollute diagnostics
+  ---
+  duration_ms: 7188.127042
+  type: 'test'
+  ...
+# Subtest: no invented edges or cycles on mutual sorries, multi-arg where helpers, or cross-file line collisions
+ok 16 - no invented edges or cycles on mutual sorries, multi-arg where helpers, or cross-file line collisions
+  ---
+  duration_ms: 14062.469042
+  type: 'test'
+  ...
+# Subtest: mutual termination never shows Proven, local hyp shadowing, decreasing_by, or-patterns, default fields, and doubt-specific badges/legends
+ok 17 - mutual termination never shows Proven, local hyp shadowing, decreasing_by, or-patterns, default fields, and doubt-specific badges/legends
+  ---
+  duration_ms: 3093.268583
+  type: 'test'
+  ...
+# Subtest: cross-file same-line gaps, where-helper targets, per-doubt coverage, mid-box hyps, tainted ancestors, term errors, clean mutuals, nested/dotted structs, and mixed legends
+ok 18 - cross-file same-line gaps, where-helper targets, per-doubt coverage, mid-box hyps, tainted ancestors, term errors, clean mutuals, nested/dotted structs, and mixed legends
+  ---
+  duration_ms: 7579.377041
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 142801.079125
