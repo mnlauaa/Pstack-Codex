@@ -4,7 +4,7 @@ A community-maintained Codex port of [Lauren Tan’s pstack](https://github.com/
 
 This port tracks the original upstream while adapting its instructions to Codex’s tools and authorization boundaries. It is not an official Cursor or OpenAI project.
 
-**Port version:** 0.15.49 · **Upstream:** 0.15.49 · **Source commit:** [`4d5593e`](https://github.com/cursor/plugins/tree/4d5593ed7f5d978ab643800443aad3d8c131d289/pstack)
+**Port version:** 0.15.50 · **Upstream:** 0.15.50 · **Source commit:** [`eb55343`](https://github.com/cursor/plugins/tree/eb55343ae3a4756eb49fee9367d1e870992414b4/pstack)
 
 ## What’s included
 
@@ -81,11 +81,11 @@ The [guide](docs/guide/README.md) retains the engineering walkthroughs. Use the 
 
 We track original `cursor/plugins/pstack` directly. The `upstream` branch holds its untouched subtree; `main` carries the Codex adaptation. Future changes merge through these shared ancestors. Maintainers should start with [AGENTS.md](AGENTS.md) and [UPSTREAM.md](UPSTREAM.md).
 
-This port is version 0.15.49, matching the integrated upstream version. [UPDATES.md](UPDATES.md) lists the features, fixes, and retained Codex differences. [UPSTREAM.md](UPSTREAM.md) explains how to merge the next original pstack update; [UPSTREAM.json](UPSTREAM.json) pins the integrated source. This update adds Lean 4.34.1 proof extraction and charts to `$statechart`, including visible proof gaps, native computation and custom axioms. Codex scope, model settings, authorization and scheduling remain unchanged.
+This port is version 0.15.50, matching the integrated upstream version. [UPDATES.md](UPDATES.md) lists the features, fixes, and retained Codex differences. [UPSTREAM.md](UPSTREAM.md) explains how to merge the next original pstack update; [UPSTREAM.json](UPSTREAM.json) pins the integrated source. This update clarifies statechart usage, temporary Lake package copies and valid SVG styling. Executable scripts are unchanged from 0.15.49. Codex scope, model settings, authorization and scheduling remain unchanged.
 
 ## Validation
 
-This integration passed 524 statechart tests (including live Lean extraction), 61 Bun tests, four Node tests, three provenance tests, strict TypeScript checks and all 63 skill validators. An independent skill trial also exercised Lean proof-gap reporting and SVG rendering. See [VALIDATION.md](VALIDATION.md) for the control failures, fixes, and tested scope.
+This integration passed 61 Bun tests, four Node tests, three provenance tests, core TypeScript checks, all 63 skill validators and a focused SVG rendering/XML check. The unchanged statechart scripts retain the 524-test and live Lean validation from 0.15.49; that suite was not rerun for this instruction-only update. See [VALIDATION.md](VALIDATION.md) for the control failures, fixes, and tested scope.
 
 To run the script checks locally, with Bun and Node installed:
 

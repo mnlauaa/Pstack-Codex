@@ -1,5 +1,16 @@
 # Pstack Codex updates
 
+## 0.15.50 — 2026-12-01
+
+Updated original **0.15.49 → 0.15.50**, source `eb55343ae3a4756eb49fee9367d1e870992414b4`, pristine snapshot `df64efd50dc03c5d00f1ae9c81426f77919f4622`. Four upstream paths changed; the collection remains 59 main skills and 23 Codex playbooks.
+
+- Simplified statechart instructions for TLA+ charts, Lean proof trees, views, trust marks, output limits and handoff. Upstream now explicitly requires temporary Lake package copies, matching the existing Codex behavior.
+- Clarified rendering guidance: put the style element first inside the SVG root so output remains valid XML. Rendering CSS and every executable script are unchanged.
+- Retained explicit invocation, scoped tools and dependencies, scratch input/output, user constraints, replay exclusions and blocked/unverified reporting. Model settings, authorization, scheduling and marketplace identities are unchanged.
+- **61 Bun tests, four Node tests, three provenance tests, core TypeScript and all 63 skill validators passed.** Three TLA+/Lean SVG samples rendered and passed XML/style-placement checks. The unchanged statechart scripts retain the historical 524-test and live Lean results from 0.15.49; that suite was not rerun. See [validation](VALIDATION.md) and [inventory](docs/upstream-0.15.50.tsv).
+
+The ordinary merge preserves original snapshot ancestry and published history. This scheduled update does not refresh the installed plugin. No new model-authored skill trial or screenshot inspection was performed.
+
 ## 0.15.49 — 2026-11-30
 
 Updated original **0.15.48 → 0.15.49**, source `4d5593ed7f5d978ab643800443aad3d8c131d289`, pristine snapshot `b7e238677d9a9d5ae58c4ac7e00a3bd7d2f5e10d`. Ninety-eight upstream paths changed (88 added, ten modified); the collection remains 59 main skills and 23 Codex playbooks.

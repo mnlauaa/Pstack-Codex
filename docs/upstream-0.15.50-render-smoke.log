@@ -1,0 +1,7 @@
+tla: rendered scripts/test/charts/Braces.mmd; theme inserted as first SVG child
+lean-lemmas: rendered scripts/test/lean-corpus/WithSorry/lemmas.mmd; theme inserted as first SVG child
+lean-proof: rendered scripts/test/lean-corpus/WithSorry/proof.mmd; theme inserted as first SVG child
+lean-lemmas.svg: valid XML; complete light/dark CSS is first child of SVG root
+lean-proof.svg: valid XML; complete light/dark CSS is first child of SVG root
+tla.svg: valid XML; complete light/dark CSS is first child of SVG root
+3 SVG rendering/XML checks passed; visual screenshot inspection was not performed.

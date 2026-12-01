@@ -1,3 +1,20 @@
+# Validation of pstack-codex 0.15.50 — 2026-12-01
+
+Pinned original `eb55343ae3a4756eb49fee9367d1e870992414b4`; original releases and tags returned empty lists. Archive PAX identity and SHA-256 `ed95fb614e7678fa9f2ec0f475aa37d464f48e99932beb22ada1fc5fc5a1cfac` checked. Pristine snapshot `df64efd50dc03c5d00f1ae9c81426f77919f4622`, tree `ee608fe32cc8c846e6d265c54f0e214afeff5bfa`, matches original file bytes and executable modes. This is a pinned main snapshot; signatures were not verified. Saved logs normalize trailing whitespace only.
+
+- Untouched upstream core passed **54 Bun tests / 154 assertions**, strict TypeScript and shell syntax. [Core control](docs/upstream-0.15.50-core-control.log).
+- Integrated core passed **61 Bun tests / 179 assertions and four Node regression tests**, strict TypeScript and shell syntax. Tools: Node 22.23.1, Bun 1.4.2 and TypeScript 7.0.2. Dependencies stayed in writable temporary copies. [Core log](docs/upstream-0.15.50-core-port.log).
+- All 16 upstream core files, all 496 upstream statechart script/fixture files and the rendering CSS are byte-identical to their 0.15.49 baselines. The integrated scripts are also unchanged. The 0.15.49 statechart 524-test, live Lean and independent forward-evaluation results below remain historical evidence; the statechart suite/typecheck and model-authored trial were not rerun for this instruction-only update.
+- Rendered one TLA+ chart and two Lean charts with existing Pele 1.9.0, then inserted the reference's complete light/dark CSS as the first child of each SVG root. All **three outputs parsed as valid SVG XML**, with exact CSS content and placement. No screenshot inspection was performed. [Rendering/XML smoke log](docs/upstream-0.15.50-render-smoke.log).
+- Three provenance regression tests, integrated snapshot ancestry and `git diff --check` passed. All **63 skill entrypoints**, 64 YAML files, 17 JSON files and concrete relative links validated with the available skill-creator validator and PyYAML 6.0.3. The collection remains 59 main skills and 23 playbooks.
+- Four conflicts covered the omitted Cursor manifest, package version, statechart instructions and rendering reference. The concise upstream text is integrated; the existing Codex runtime binding, inspection/scope requirements, dependency authorization, scratch package handling and replay/custom-extractor exclusion remain. Upstream's new temporary Lake copy instruction aligns with the prior port, while dependency and toolchain scope stay explicit.
+- Static instruction evaluation covered absent Java/TLC, absent or unsupported Lean, unavailable renderer, Lake setup writes, executable view/package inputs and replay-only evidence. Each dependent step remains blocked/unverified or scoped to authorized scratch resources; no unsupported install or proof claim is introduced. This evaluates text, not live model compliance.
+- Byte comparisons preserved **614 protected files and scripts**, including runtime, workflows, model setup, worker contract, invocation policies, marketplace, maintenance instructions and every executable script. The user's untracked model configuration remains unchanged. No deployment workflow was added.
+
+No new live Lean/TLC run, independent agent review, model-authored trial, native Windows/Linux or real Bun/Deno statechart execution, screenshot-based visual check, PR lifecycle, scheduler, cloud integration or installed-plugin refresh was exercised. Their prior documented limits remain. The ordinary merge preserves the pristine snapshot parent and published history. See [inventory](docs/upstream-0.15.50.tsv).
+
+---
+
 # Validation of pstack-codex 0.15.49 — 2026-11-30
 
 Pinned original `4d5593ed7f5d978ab643800443aad3d8c131d289`; original releases and tags returned empty lists. Archive PAX identity and SHA-256 `94a88ea6eea27f0ef622bdb1686e754e6680de5afe94d135ba276de6779d6d14` checked. Pristine snapshot `b7e238677d9a9d5ae58c4ac7e00a3bd7d2f5e10d`, tree `e7c3c1d3bd62fd84ffa7ffdbe91fa0f4983425ac`, matches the original subtree bytes and executable modes. This is a pinned main snapshot; signatures were not verified. Saved logs normalize trailing whitespace only.
