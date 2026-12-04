@@ -1,3 +1,19 @@
+# Validation of pstack-codex 0.15.51 — 2026-12-04
+
+Pinned original `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb`; original releases and tags returned empty lists. Archive PAX identity and SHA-256 `6387a0fd20dbfad147c6d94f53aa3b39188a44f0075c83f7c46416d2fd7bd9ab` checked. Pristine snapshot `a9db676af17fbab74c0bdb81e4d0891d53c052e6`, tree `defc4895e1ba72b7192d051a9560ee9d0c6ad363`, matches original file bytes and modes. This is a pinned main snapshot; signatures were not verified. Saved logs normalize trailing whitespace only.
+
+- Untouched upstream core passed **54 Bun tests / 154 assertions**, strict TypeScript and shell syntax. [Control log](docs/upstream-0.15.51-core-control.log).
+- Integrated core passed **61 Bun tests / 179 assertions and four Node regression tests**, strict TypeScript and shell syntax. The [first run](docs/upstream-0.15.51-core-first.log) hit the existing fork-identity subprocess's two-second timeout; a complete [rerun](docs/upstream-0.15.51-core-port.log) passed without source or timeout changes. Tools: Node 22.23.1, Bun 1.4.2 and TypeScript 7.0.2. Dependencies stayed in writable temporary copies.
+- All 16 upstream core files and 496 upstream statechart script/fixture files are byte/mode-identical to 0.15.50; integrated scripts are unchanged too. The 0.15.49 statechart 524-test, live Lean and forward-evaluation results below remain historical evidence. Statechart tests/typechecks and live Lean/TLC/rendering were not rerun for this instruction-only update.
+- Three provenance regression tests, integrated snapshot ancestry and `git diff --check` passed. All **64 skill entrypoints**, 65 YAML files, 17 JSON files and concrete relative links validated with the available skill-creator validator and PyYAML 6.0.3. The collection now has 60 main skills and 23 playbooks.
+- Six conflicts covered the omitted Cursor manifest, package version, README, help, recipes and Eval. Each new upstream delta was applied to the Codex text; no ours-strategy merge was used. The new explicit-only policy is represented in `agents/openai.yaml`. Required guardrails, read-only audit scope, supported models, worker limits and evidence limitations remain explicit.
+- An independent same-model delegate completed a bounded no-prose audit-only request. Its answer identified two redundant claims, retained the unenforced signed-record guardrail, and all three fixture hashes/file membership remained unchanged. Additional missing-capability cases received static instruction review. [Inputs, result and limits](docs/upstream-0.15.51-forward.md). No raw delegate trace was retrieved or claimed as file-read proof.
+- Byte comparisons preserved **610 protected files and scripts**, including the shared runtime, other playbooks, worker contract, model setup, invocation policies, marketplace, maintenance instructions and all scripts. The user's untracked model configuration remains unchanged. No deployment workflow was added.
+
+No full three-condition/nine-replicate ablation, cross-vendor judge, live enforcement-generation/pruning run, independent source-code review, native Windows/Linux or real Bun/Deno statechart execution, PR lifecycle, scheduler, cloud integration or installed-plugin refresh was exercised. The ordinary merge preserves the pristine snapshot parent and published history. See [inventory](docs/upstream-0.15.51.tsv).
+
+---
+
 # Validation of pstack-codex 0.15.50 — 2026-12-01
 
 Pinned original `eb55343ae3a4756eb49fee9367d1e870992414b4`; original releases and tags returned empty lists. Archive PAX identity and SHA-256 `ed95fb614e7678fa9f2ec0f475aa37d464f48e99932beb22ada1fc5fc5a1cfac` checked. Pristine snapshot `df64efd50dc03c5d00f1ae9c81426f77919f4622`, tree `ee608fe32cc8c846e6d265c54f0e214afeff5bfa`, matches original file bytes and executable modes. This is a pinned main snapshot; signatures were not verified. Saved logs normalize trailing whitespace only.

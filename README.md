@@ -4,11 +4,11 @@ A community-maintained Codex port of [Lauren Tan’s pstack](https://github.com/
 
 This port tracks the original upstream while adapting its instructions to Codex’s tools and authorization boundaries. It is not an official Cursor or OpenAI project.
 
-**Port version:** 0.15.50 · **Upstream:** 0.15.50 · **Source commit:** [`eb55343`](https://github.com/cursor/plugins/tree/eb55343ae3a4756eb49fee9367d1e870992414b4/pstack)
+**Port version:** 0.15.51 · **Upstream:** 0.15.51 · **Source commit:** [`aa9d1df`](https://github.com/cursor/plugins/tree/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack)
 
 ## What’s included
 
-- **59 main skills** for implementation, investigation, architecture, reviews, testing, and technical writing.
+- **60 main skills** for implementation, investigation, architecture, reviews, testing, and technical writing.
 - **23 playbooks** for coordinated development and longer-running work.
 - Codex adaptations for native delegation, model inheritance, worktree isolation, scoped history, and supported scheduling.
 - Plan validation, worktree auditing, and GitHub PR-watching scripts.
@@ -19,6 +19,7 @@ This port tracks the original upstream while adapting its instructions to Codex�
 - `$sharpen` to rewrite a prompt with expert methods, raw sources, an outside check, and experiments for empirical choices, without executing the task.
 - [`$reframe`](skills/reframe/SKILL.md) to name your problem with source-checked expert terms and neighboring-field analogies, then rewrite your description without implementing it.
 - `$create-formal-verification-skill` and `$maintain-formal-verification-skill` for bounded property checks and keeping them aligned with the code. Verifiers are not bundled.
+- [`$no-prose`](skills/no-prose/SKILL.md) to audit agent-facing text, replace enforceable rules with checks, and evaluate remaining prose. Audit-only requests leave files unchanged; operational and policy guardrails remain protected. Try `$no-prose review this repo; propose cuts without editing files`.
 - Source provenance, a change log, and a three-way merge guide for future upstream updates.
 
 ## Install in Codex
@@ -32,7 +33,7 @@ codex plugin marketplace list
 
 Restart the desktop app, open Plugins, select **Pstack for Codex**, and install **pstack-codex**. Start a new chat and select **poteto-help** for a tour or **poteto-mode** to run a workflow. Adding the marketplace makes the plugin discoverable; it does not itself install the plugin.
 
-The [marketplace catalog](.agents/plugins/marketplace.json) points to this repository’s root plugin. Plugin installation discovers the 59 main skills under `skills/`; the root `SKILL.md` is a separate entry for direct use, and the dormant Benny skills are outside that discovery directory.
+The [marketplace catalog](.agents/plugins/marketplace.json) points to this repository’s root plugin. Plugin installation discovers the 60 main skills under `skills/`; the root `SKILL.md` is a separate entry for direct use, and the dormant Benny skills are outside that discovery directory.
 
 To refresh the marketplace after new commits:
 
@@ -81,11 +82,11 @@ The [guide](docs/guide/README.md) retains the engineering walkthroughs. Use the 
 
 We track original `cursor/plugins/pstack` directly. The `upstream` branch holds its untouched subtree; `main` carries the Codex adaptation. Future changes merge through these shared ancestors. Maintainers should start with [AGENTS.md](AGENTS.md) and [UPSTREAM.md](UPSTREAM.md).
 
-This port is version 0.15.50, matching the integrated upstream version. [UPDATES.md](UPDATES.md) lists the features, fixes, and retained Codex differences. [UPSTREAM.md](UPSTREAM.md) explains how to merge the next original pstack update; [UPSTREAM.json](UPSTREAM.json) pins the integrated source. This update clarifies statechart usage, temporary Lake package copies and valid SVG styling. Executable scripts are unchanged from 0.15.49. Codex scope, model settings, authorization and scheduling remain unchanged.
+This port is version 0.15.51, matching the integrated upstream version. [UPDATES.md](UPDATES.md) lists the features, fixes, and retained Codex differences. [UPSTREAM.md](UPSTREAM.md) explains how to merge the next original pstack update; [UPSTREAM.json](UPSTREAM.json) pins the integrated source. This update adds `$no-prose` and improves Eval with preregistered controls, repeated trials and counterbalanced judgments. Executable scripts are unchanged from 0.15.50. Codex scope, model settings, authorization and scheduling remain unchanged.
 
 ## Validation
 
-This integration passed 61 Bun tests, four Node tests, three provenance tests, core TypeScript checks, all 63 skill validators and a focused SVG rendering/XML check. The unchanged statechart scripts retain the 524-test and live Lean validation from 0.15.49; that suite was not rerun for this instruction-only update. See [VALIDATION.md](VALIDATION.md) for the control failures, fixes, and tested scope.
+This integration passed 61 Bun tests, four Node tests, three provenance tests, core TypeScript checks, all 64 skill validators and a bounded audit-only no-prose trial. The unchanged statechart scripts retain the 524-test and live Lean validation from 0.15.49; that suite was not rerun for this instruction-only update. See [VALIDATION.md](VALIDATION.md) for the control failures, fixes, and tested scope.
 
 To run the script checks locally, with Bun and Node installed:
 

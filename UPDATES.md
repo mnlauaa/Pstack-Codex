@@ -1,5 +1,16 @@
 # Pstack Codex updates
 
+## 0.15.51 — 2026-12-04
+
+Updated original **0.15.50 → 0.15.51**, source `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb`, pristine snapshot `a9db676af17fbab74c0bdb81e4d0891d53c052e6`. Eight upstream paths changed; the collection now contains 60 main skills and 23 Codex playbooks.
+
+- Added explicit-only `$no-prose`: inventory agent-facing prose, replace enforceable claims with real checks, then evaluate eligible survivors across three blinded conditions with three fresh replicates each. Audit-only requests propose edits without changing files; required guardrails remain protected until verified enforcement replaces them.
+- Eval now preregisters decisions, pairs treatment/control cells, repeats noisy trials, grades deterministically first and counterbalances subjective judgments. Codex preserves supported model choices, native isolated workers and scoped traces. Missing isolation, raw evidence or a required other-vendor judge leaves the affected conclusions inconclusive.
+- Updated help, guide, package version, source pins and the customization map. All executable scripts, existing invocation policies, shared runtime, authorization, model setup, scheduling and marketplace identity are unchanged.
+- **61 Bun tests, four Node tests, three provenance tests, core TypeScript and all 64 skill validators passed.** The first core run hit an existing subprocess timeout; a complete rerun passed without code or timeout changes. An independent same-model audit-only trial preserved all fixture files and retained an unenforced signed-record guardrail. See [validation](VALIDATION.md), [forward trial](docs/upstream-0.15.51-forward.md) and [inventory](docs/upstream-0.15.51.tsv).
+
+The ordinary merge preserves snapshot ancestry and published history. No full three-arm ablation, cross-vendor judgment, statechart suite rerun or installed-plugin update was performed.
+
 ## 0.15.50 — 2026-12-01
 
 Updated original **0.15.49 → 0.15.50**, source `eb55343ae3a4756eb49fee9367d1e870992414b4`, pristine snapshot `df64efd50dc03c5d00f1ae9c81426f77919f4622`. Four upstream paths changed; the collection remains 59 main skills and 23 Codex playbooks.
