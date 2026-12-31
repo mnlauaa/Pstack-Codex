@@ -11,6 +11,21 @@ Setup preserves existing model selections. Retired how-explorer and why roles ar
 
 Re-read changed configuration before the next dispatch. Existing agents keep their launch settings. A longer panel uses more total work and is queued within the available worker slots.
 
+### Preview assignments
+
+Ask `$pstack-codex:setup-pstack check` to inspect the current project without writing files or starting workers. For example, if three reviewers use the same model and effort, you will see three runs and one model choice to verify. The Arena judge pool supplies at most one judge. Inherited choices alone cannot provide a different vendor.
+
+You can also run the [offline checker](../../skills/poteto-mode/scripts/check-models.mjs) with Node.js 18.3+ from your project root. Replace the example script path with its location in the package.
+
+```sh
+node "/path/to/Pstack-Codex/skills/poteto-mode/scripts/check-models.mjs"
+node "/path/to/Pstack-Codex/skills/poteto-mode/scripts/check-models.mjs" --json "candidate models.json"
+```
+
+With no file argument, the checker reads `.codex/pstack/models.json` and shows the built-in defaults if absent. Run it from the project root. Both the default and any named candidate must resolve to regular `.json` files inside that directory, including when a path goes through a link. To preview a configuration from elsewhere, supply its JSON on standard input with `--json -`.
+
+An explicitly named missing file, a rejected path, malformed JSON or an invalid role shape produces a nonzero exit. Unused role names and unrecognized assignment fields are warnings. An exit of zero means the file passed structural checks. Only the active host can confirm model availability, supported effort levels and vendor identity.
+
 ## Verify the real app
 
 Use the existing project harness where possible. If it lacks the needed user path, [create-verification-skill](../../skills/create-verification-skill/SKILL.md) can create a project-local verification workflow. Confirm the actual control and recording tools are available before promising those checks.

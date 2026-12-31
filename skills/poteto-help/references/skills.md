@@ -31,6 +31,7 @@
 | Vet a performance number before reporting or acting on it | [`$benchmark-checklist`](../../benchmark-checklist/SKILL.md) |
 | Run a large or cross-cutting change, or one to review after stepping away | [`$figure-it-out`](../../figure-it-out/SKILL.md) |
 | Keep a decision log during a run, and review it afterward | [`$show-me-your-work`](../../show-me-your-work/SKILL.md) |
+| Preview roles and reviewer counts without editing the project | [`$setup-pstack check`](../../setup-pstack/SKILL.md#check-without-changes) |
 | Pick a model for each role and a reasoning budget | [`$setup-pstack`](../../setup-pstack/SKILL.md) |
 | Turn their own working habits into a personal mode skill | [`$automate-me`](../../automate-me/SKILL.md) |
 | Turn what a finished task taught into skill edits | [`$reflect`](../../reflect/SKILL.md) |

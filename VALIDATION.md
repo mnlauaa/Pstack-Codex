@@ -1,3 +1,19 @@
+# Setup preview input checks — 2026-12-31
+
+On Windows with Node 24.16.0, all 12 checker tests passed. Three boundary tests failed on the original implementation and passed after the change. They cover project files, external input on stdin, paths outside the project, directory junctions, file extensions and directories. An additional test verified a link to a nested file inside the project. SonarJS 4.2.3 measured a drop in cognitive complexity from 19 to 13 for `preview` with no function above 15.
+
+With Bun 1.5.0 the fork identity fixture failed both before and after the change (60/61 passed). The separate Node run passed 11/12 before and 15/16 after. Both runs failed the checkout path assertion in `worktree-audit.test.mjs` on Windows. TypeScript and Bash syntax checks passed.
+
+---
+
+# Read-only role preview — 2026-12-30
+
+On Windows with Node 24.16.0, all eight tests in `skills/poteto-mode/scripts/check-models.test.mjs` passed. They exercise the CLI against the documented defaults, repeated seats, ordered judge candidates, malformed input, ignored settings, a UTF-8 BOM and paths with spaces. The tests check for unexpected writes. The setup skill passed validation, the new links resolved, and both upstream checks passed. An isolated Codex CLI 0.177.3 request to a local test endpoint included the full setup entry. No model responded and no live model availability or provider selection was tested.
+
+The same two Windows failures reproduced on base `2310970` and the preview branch. Bun 1.3.14 passed 60 of 61 tests on both runs, failing the fork identity fixture. Running the Node suite separately gave 3 of 4 on base and 11 of 12 with the preview. Both failed at `worktree-audit.test.mjs:34`. TypeScript and `bash -n worktree-audit.sh` passed.
+
+---
+
 # Marketplace update for 0.15.51+codex.1 — 2026-12-21
 
 Tested with Codex CLI `0.179.0-alpha.5.1`, a temporary `CODEX_HOME` and a Git marketplace backed by a disposable local clone. The starting installation was `7dc016f` (0.15.51) with the 14,066-byte `poteto-mode` entry.

@@ -1,5 +1,13 @@
 # Pstack Codex updates
 
+## Unreleased — 2026-12-31
+
+The setup preview checks both the requested path and the resolved file against the project directory. Use standard input to preview JSON from outside the project.
+
+## Unreleased — 2026-12-30
+
+`$setup-pstack check` previews project roles without changing them. The offline checker reports invalid assignments, unused settings, panel sizes and distinct choices that still need host verification. The project schema, defaults, skill count, upstream pin and installed version remain unchanged.
+
 ## 0.15.51+codex.1 — 2026-12-21
 
 This build identifies the [prompt truncation fix](https://github.com/mnlauaa/Pstack-Codex/commit/5b734fc8674b938c540a0976def93d220be08372) in the marketplace. Users of the original 0.15.51 build can [refresh the marketplace and verify the installed version](README.md#update-an-existing-installation). The plugin name, marketplace name and original 0.15.51 source pin stay the same.

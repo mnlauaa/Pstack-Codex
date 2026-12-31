@@ -65,6 +65,8 @@ Cloning alone does not register skills or alter Codex settings. The root [SKILL.
 
 ## Codex behavior
 
+Run [`$pstack-codex:setup-pstack check`](docs/guide/01-setup.md#preview-assignments) to preview the project's model assignments and reviewer counts without changing settings or launching workers.
+
 Read the [runtime contract](skills/poteto-mode/references/codex-runtime.md). It binds native subagents, explicit worktrees, model inheritance, scoped history, real scheduling, and authorization. Model preferences are optional; [setup-pstack](skills/setup-pstack/SKILL.md) writes project-local JSON when requested. Panels default to independent inherited-model runs. Workers run within the host's actual limit.
 
 The main collection retains its existing explicit-invocation policies. The new entry skill permits normal discovery. Internal skill names resolve within this package, avoiding collisions with other installed skills.
